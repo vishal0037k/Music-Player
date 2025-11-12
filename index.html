@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Punjabi Music Player - Vishal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="music-player-container">
+
+    <!-- Heading -->
+    <h1 class="main-heading">Punjabi Music Player </h1>
+
+    <div class="player-layout">
+
+      <!-- LEFT SIDE: Song Info -->
+      <div class="song-info">
+        <img id="artist-photo" src="./images/artist1.jpg" alt="Artist Photo">
+        <h2 id="song-title">Umbrella</h2>
+        <p id="artist-name">Artist: Diljit Dosanjh</p>
+      </div>
+
+      <!-- CENTER: Music Thumbnail -->
+      <div class="music-thumbnail">
+        <img id="album-cover" src="./images/pic_m1.png" alt="Album Cover">
+        <audio id="audio" src="./music/song1.mp3"></audio>
+      </div>
+
+      <!-- RIGHT SIDE: Playlist -->
+      <div class="playlist-section">
+        <h3>Playlist</h3>
+        <table id="playlist-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Title</th>
+              <th>Artist</th>
+            </tr>
+          </thead>
+          <tbody id="song-list"></tbody>
+        </table>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM: Controls -->
+    <div class="controls-section">
+
+      <!-- Progress Bar with Time -->
+      <div class="progress-container">
+        <span id="current-time">0:00</span>
+        <input type="range" id="progress" value="0" max="100">
+        <span id="duration">0:00</span>
+      </div>
+
+      <!-- Volume Control -->
+      <div class="volume-control">
+        <button id="vol-down">➖</button>
+        <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8">
+        <button id="vol-up">➕</button>
+      </div>
+
+      <!-- Playback Buttons -->
+      <div class="control-buttons">
+        <button id="prev">⏮️</button>
+        <button id="play">▶️</button>
+        <button id="pause">⏸️</button>
+        <button id="next">⏭️</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
